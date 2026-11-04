@@ -2,6 +2,9 @@ import globals from "globals";
 import pluginJs from "@eslint/js";
 import tseslint from "typescript-eslint";
 import eslintPluginPrettierRecommended from "eslint-plugin-prettier/recommended";
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 export default [
   eslintPluginPrettierRecommended,
